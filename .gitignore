@@ -1,4 +1,4 @@
-# Byte compiled
+# Byte-compiled / optimized
 __pycache__/
 *.py[cod]
 *.pyo
@@ -13,3 +13,18 @@ venv/
 
 # Pytest cache
 .pytest_cache/
+
+# Environment variables — never commit secrets
+.env
+
+# Runtime logs (keep the folder, ignore the log files)
+logs/*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
